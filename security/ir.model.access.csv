@@ -1,0 +1,1 @@
+id,name,model_id:id,group_id,perm_read,perm_write,perm_create,perm_unlink\naccess_lettermgmt_user,access_lettermgmt_user,model_lettermgmt_letter,lettermgmt.group_lettermgmt_user,1,1,1,0\naccess_lettermgmt_manager,access_lettermgmt_manager,model_lettermgmt_letter,lettermgmt.group_lettermgmt_manager,1,1,1,1\n
